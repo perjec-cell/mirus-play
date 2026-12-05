@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>MIRUS Play | MIRUS OOH</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap bar"><strong class="brand">MIRUS<span>OOH</span></strong><span class="motto">De la idea a la solución</span></div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro"><span class="eyebrow">Portal de clientes</span><h1 id="title">MIRUS <em>Play</em></h1><p>Tu publicidad, siempre actualizada</p></div>
+      <div class="art" aria-hidden="true"><div class="pole"></div><div class="screen"><i></i><i></i><i></i></div></div>
+    </section>
+    <div class="location"><span class="pin" aria-hidden="true">⌖</span><strong>San José de Morán, Calderón, Quito</strong><span class="dimensions">Pantalla LED · 4 × 3 metros</span></div>
+    <form id="request">
+      <h2>Nueva solicitud</h2>
+      <div class="fields">
+        <div class="field"><label for="video">Video publicitario</label>
+          <div class="file-box"><span class="file-icon" aria-hidden="true">▷</span><div><strong id="file-name">Seleccionar video</strong><small>Archivo MP4</small></div><span class="plus" aria-hidden="true">+</span><input id="video" type="file" accept=".mp4,video/mp4" required aria-describedby="file-name file-error"></div>
+          <small class="error" id="file-error" role="status"></small>
+        </div>
+        <div class="field"><label for="date">Fecha de publicación</label><input type="date" id="date" required aria-describedby="date-error"><small class="error" id="date-error" role="status"></small></div>
+      </div>
+      <div class="action"><p>Adjunta manualmente el video en WhatsApp antes de enviar tu solicitud.</p><button type="submit" disabled>Continuar en WhatsApp <span aria-hidden="true">↗</span></button></div>
+    </form>
+    <aside><b aria-hidden="true">i</b><div>La fecha solicitada está sujeta a revisión y confirmación de MIRUS. <span>MIRUS revisará, aprobará y publicará el video.</span></div></aside>
+  </main>
+</body>
+</html>
